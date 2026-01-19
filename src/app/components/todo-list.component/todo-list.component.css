@@ -1,4 +1,4 @@
- .todo-container {
+.todo-container {
       max-width: 600px;
       margin: 0 auto;
       padding: 20px;
@@ -45,6 +45,15 @@
       border: 1px solid #4CAF50;
       border-radius: 4px;
       width: 200px;
+    }
+    .edit-btn {
+      margin-left: 8px;
+      background: #2196F3;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
     }
     .delete-btn {
       margin-left: auto;
